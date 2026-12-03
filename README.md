@@ -2,11 +2,15 @@
 
 dms is a command-line dead man's switch that will trigger one or more actions unless postponed.
 
-[![Build Status](https://github.com/xmidt-org/dms/actions/workflows/ci.yml/badge.svg)](https://github.com/xmidt-org/dms/actions/workflows/ci.yml)
-[![codecov.io](http://codecov.io/github/xmidt-org/dms/coverage.svg?branch=main)](http://codecov.io/github/xmidt-org/dms?branch=main)
-[![Apache V2 License](http://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/xmidt-org/dms/blob/main/LICENSE)
-[![GitHub Release](https://img.shields.io/github/release/xmidt-org/dms.svg)](https://github.com/xmidt-org/dms/releases)
-[![GoDoc](https://pkg.go.dev/badge/github.com/xmidt-org/dms)](https://pkg.go.dev/github.com/xmidt-org/dms)
+[![Build Status](https://github.com/rdkcentral/dms/actions/workflows/ci.yml/badge.svg)](https://github.com/rdkcentral/dms/actions/workflows/ci.yml)
+[![Apache V2 License](http://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/rdkcentral/dms/blob/main/LICENSE)
+[![GitHub Release](https://img.shields.io/github/release/rdkcentral/dms.svg)](https://github.com/rdkcentral/dms/releases)
+[![GoDoc](https://pkg.go.dev/badge/github.com/rdkcentral/dms)](https://pkg.go.dev/github.com/rdkcentral/dms)
+
+> [!NOTE]
+> This repository moved from [xmidt-org/dms](https://github.com/xmidt-org/dms).
+> The Go module path is now `github.com/rdkcentral/dms`. To migrate, change
+> imports of `github.com/xmidt-org/dms` to `github.com/rdkcentral/dms`.
 
 ## Table of Contents
 
@@ -104,7 +108,7 @@ By participating, you agree to this Code.
 ## Install
 
 ```
-go get -u github.com/xmidt-org/dms
+go get -u github.com/rdkcentral/dms
 ```
 
 ## Contributing

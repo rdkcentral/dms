@@ -10,7 +10,7 @@ Vendor:     Comcast
 Packager:   Comcast
 Group:      System Environment/Daemons
 License:    ASL 2.0
-URL:        https://github.com/xmidt-org/dms
+URL:        https://github.com/rdkcentral/dms
 Source0:    %{name}-%{version}.tar.gz
 
 Prefix:     /opt
