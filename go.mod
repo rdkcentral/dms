@@ -1,4 +1,4 @@
-module github.com/xmidt-org/dms
+module github.com/rdkcentral/dms
 
 go 1.26
 
