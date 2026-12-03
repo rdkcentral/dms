@@ -6,8 +6,8 @@ package main
 import (
 	"time"
 
+	"github.com/rdkcentral/chronon"
 	"github.com/stretchr/testify/suite"
-	"github.com/xmidt-org/chronon"
 	"go.uber.org/fx"
 	"go.uber.org/fx/fxtest"
 )

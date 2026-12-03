@@ -10,7 +10,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/xmidt-org/chronon"
+	"github.com/rdkcentral/chronon"
 	"go.uber.org/fx"
 )
 
