@@ -12,7 +12,7 @@ require (
 	go.uber.org/multierr v1.10.0 // indirect
 )
 
-require github.com/rdkcentral/chronon v0.1.17
+require github.com/rdkcentral/chronon v0.1.18
 
 require (
 	go.uber.org/zap v1.26.0 // indirect
